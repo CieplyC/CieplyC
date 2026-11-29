@@ -4,6 +4,8 @@ I'm a programming student based in Lublin, Poland, interested in building useful
 
 I'm a co-founder and frontend developer at WebWind, where I help build websites for clients. I'm currently a manual testing intern at Netrix, where I test software and fix issues I find.
 
+I'm open to part-time frontend, full-stack and software testing opportunities. Connect with me on [LinkedIn](https://www.linkedin.com/in/blazejciepiel/).
+
 ## Featured project
 
 ### [TechniShop](https://github.com/TechniShop-com/Frontend)
